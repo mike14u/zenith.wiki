@@ -4,46 +4,46 @@
 
 ## adapters
 
-**GenericListAdapter**
+* **GenericListAdapter**
 
-Will automatically parse your POJOs / POKOs into the RecyclerView Adapter hassle free. Does the work for you, reuse and customize as much as you want. Friendly for object related manipulation in lists, and the performance won't suffer
+> Will automatically parse your POJOs / POKOs into the RecyclerView Adapter hassle free. Does the work for you, reuse and customize as much as you want. Friendly for object related manipulation in lists, and the performance won't suffer
 
 ## dialogs
 
-**DialogHelper**
+* **DialogHelper**
 
-**FixedHoloDatePickerDialog**
+* **FixedHoloDatePickerDialog**
 
-Enforces the Holo Date Picker to all DatePickers customized to use this class.
+> Enforces the Holo Date Picker to all DatePickers customized to use this class.
 
-**ProgressDialogHelper**
+* **ProgressDialogHelper**
 
-Generates a ProgressDialog to show & hide at the same time. String and behavior for cancellation could be customized
+> Generates a ProgressDialog to show & hide at the same time. String and behavior for cancellation could be customized
 
 ## models/warp
 
-**Pointer**
+* **Pointer**
 
-**Status**
+* **Status**
 
 ## utils
 
-**AnimatorHelper**
+* **AnimatorHelper**
 
-**CheckNetwork**
+* **CheckNetwork**
 
-**DebugLog**
+* **DebugLog**
 
-**EndlessRecyclerOnScrollListener**
+* **EndlessRecyclerOnScrollListener**
 
-**FormHelper**
+* **FormHelper**
 
-**MathUtils**
+* **MathUtils**
 
-**NetworkStateReceiver**
+* **NetworkStateReceiver**
 
 ## widgets
 
-**NoScrollTextView**
+* **NoScrollTextView**
 
-**TextViewLinkHandler**
+* **TextViewLinkHandler**
