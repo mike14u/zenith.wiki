@@ -1,14 +1,14 @@
-Zenith is a library for Android written in Kotlin for ready made helpers and make development easier. It covers wide ranges of support from widgets to raw utility classes. If there are things we can improve or add to the library, feel free, just let me know.
+> Zenith is a library for Android written in Kotlin for ready made helpers and make development easier. It covers wide ranges of support from widgets to raw utility classes. If there are things we can improve or add to the library, feel free, just let me know.
 
 ### adapters
-***
+============
 
 **GenericListAdapter**
 
 Will automatically parse your POJOs / POKOs into the RecyclerView Adapter hassle free. Does the work for you, reuse and customize as much as you want. Friendly for object related manipulation in lists, and the performance won't suffer
 
 ### dialogs
-***
+===========
 
 **DialogHelper**
 
