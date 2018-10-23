@@ -41,7 +41,7 @@ Contains some math logic for most of its functions.
 
 * ```shortCount``` makes numbers to display 1k instead of 1000 or 1m instead of 1000000 and so on.
 * ```compareVersion``` compares 2 SemVer versions (via String) and returns either 1 or 0 to which is higher. For more information about SemVer please refer to [https://semver.org/](https://semver.org/).
-* ```getIdFromUrl``` is self explanatory, e.g. (http://www.google.com/12 returns 12).
+* ```getIdFromUrl``` is self explanatory, for example: http://www.google.com/12 will return 12.
 
 ## NetworkStateReceiver
 BroadcastReceiver for your NetworkState. Detects if network is available or unavailable. Similar to CheckNetwork, but this could prompt the interfaces in real time e.g. once internet connection is suddenly available do this. The two have different scenarios of usage.
