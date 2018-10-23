@@ -1,8 +1,8 @@
 ## CheckNetwork
-Network Connection checker, informs the user if there is network connection or none.
+Network Connection checker, returns a boolean to the user if there is network connection.
 
 ```
-CheckNetwork.isInternetAvailable(...) // Returns true or false whether it is or it isn't
+CheckNetwork.isInternetAvailable(...)
 ```
 
 ## DebugLog
@@ -44,7 +44,7 @@ Contains some math logic for most of its functions.
 * ```getIdFromUrl``` is self explanatory, e.g. (http://www.google.com/12 returns 12).
 
 ## NetworkStateReceiver
-BroadcastReceiver for your NetworkState. Detects if network is available or unavailable.
+BroadcastReceiver for your NetworkState. Detects if network is available or unavailable. Similar to CheckNetwork, but this could prompt the interfaces in real time e.g. once internet connection is suddenly available do this. The two have different scenarios of usage.
 
 ```
 // Interface References
