@@ -1,1 +1,2 @@
+## GenericListAdapter
 Will automatically parse your POJOs / POKOs into the RecyclerView Adapter hassle free. Does the work for you, reuse and customize as much as you want. Friendly for object related manipulation in lists, and the performance won't suffer
